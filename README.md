@@ -1,3 +1,5 @@
+
+
 # Swiss Tech Event - Azure Quickstart Guide
 
 This is a template repository, see the different __branches__ for the actual event-specific pages.
@@ -26,7 +28,6 @@ We recommend: https://docs.microsoft.com/en-us/learn/modules/azure-architecture-
 
 __Hint__: 
 If English is not your first language, try changing `/en-us/` to `/de-de/` (for example). Works for most `*.microsoft.com` pages, including docs and learn tutorials.
-
 
 
 
@@ -90,7 +91,6 @@ __Documentation Overview__ (all services): https://docs.microsoft.com/en-us/azur
 
 
 
-
 ### Web Apps and APIs
 - __Azure App Service__:  Azure App Service enables you to build and host web apps, mobile back ends, and RESTful APIs in the programming language of your choice without managing infrastructure.
   - Docs: https://docs.microsoft.com/en-us/azure/app-service/
@@ -126,12 +126,11 @@ https://docs.microsoft.com/en-us/azure/storage/blobs/
 
 
 
-
 ### Machine Learning and Data Science
 Solutions for Advanced Data Analysis with Python, MLOps etc.
 
 - __Azure Machine Learning__: Train, test deploy your Machine Learning Models
-- ML Studio: https://ml.azue.com
+- ML Studio: https://ml.azure.com
 - Docs: https://docs.microsoft.com/en-us/azure/machine-learning/
 
 - __Azure Databricks__: Unified Analytics Platform.
@@ -175,8 +174,6 @@ These are APIs and Cloud tools you can use for building intelligent aplications.
 
 
 
-
-
 ###  Azure SDKs and REST API
 Most Azure Servies have SDK support for common languages (Python, JavaScript, C#, ...)
 
@@ -184,5 +181,3 @@ Most Azure Servies have SDK support for common languages (Python, JavaScript, C#
   - SDK API Browser: https://docs.microsoft.com/en-us/python/api/?view=azure-python
 - JavaScript / Node
   - SDK API Browser: https://docs.microsoft.com/en-us/javascript/api/?view=azure-node-latest
-
-
